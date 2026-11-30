@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">Theater Fullday</string>
+    <string name="app_tagline">Ruang obrolan real-time Panggung Utama dan percakapan pribadi berbasis PIN.</string>
+
+    <string name="nav_home">Beranda</string>
+    <string name="nav_status">Status</string>
+    <string name="nav_profile">Profil</string>
+
+    <string name="auth_title">Theater Fullday</string>
+    <string name="auth_subtitle">Masuk dengan akun Google untuk terhubung ke Panggung Utama, Beranda Status, dan obrolan pribadi berbasis PIN.</string>
+    <string name="auth_google_button">Masuk dengan Google</string>
+    <string name="auth_legal_privacy">Kebijakan Privasi</string>
+    <string name="auth_legal_terms">Syarat &amp; Ketentuan</string>
+    <string name="auth_legal_delete">Info Hapus Akun</string>
+
+    <string name="offline_banner">Mode Offline · Menunggu koneksi kembali</string>
+    <string name="cd_app_emblem">Emblem Theater Fullday</string>
+    <string name="cd_stage_banner">Ilustrasi panggung Theater Fullday</string>
+    <string name="cd_back">Kembali</string>
+    <string name="cd_close">Tutup</string>
+    <string name="cd_send">Kirim pesan</string>
+    <string name="cd_emoji">Pilih stiker atau emoji panggung</string>
+    <string name="cd_attach_photo">Lampirkan foto</string>
+    <string name="cd_attach_file">Lampirkan file</string>
+    <string name="cd_record_voice">Rekam pesan suara</string>
+    <string name="cd_stop_voice">Hentikan rekaman suara</string>
+    <string name="cd_voice_call">Panggilan suara</string>
+    <string name="cd_stage_attendees">Lihat daftar pengguna yang hadir</string>
+    <string name="cd_toggle_sound">Atur suara notifikasi panggung</string>
+    <string name="cd_add_friend">Tambah teman lewat PIN</string>
+    <string name="cd_copy_pin">Salin PIN</string>
+    <string name="cd_share_pin">Bagikan PIN</string>
+    <string name="cd_share_app">Bagikan aplikasi Theater Fullday</string>
+
+    <string name="notification_channel_private_id">private_messages</string>
+    <string name="notification_channel_private_name">Pesan Pribadi</string>
+    <string name="notification_channel_private_desc">Notifikasi push untuk pesan obrolan pribadi baru</string>
+</resources>

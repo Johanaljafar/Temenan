@@ -1,0 +1,2 @@
+-keep class com.example.data.model.** { *; }
+-keep class org.webrtc.** { *; }
